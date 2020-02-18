@@ -11,3 +11,5 @@ Before selecting a camera, you must select which type of camera you want to crea
                                                                       // takes in an aspect ratio
 	}
 ```
+
+[Previous](https://github.com/da772/BlackJack/wiki/ExampleEntryPoint) | [Next](https://github.com/da772/BlackJack/wiki/ExampleScene)
