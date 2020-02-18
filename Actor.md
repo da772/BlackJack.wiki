@@ -3,7 +3,7 @@
 ### Usage
 ```Java
     Actor.Create("ExampleActor", scene).AddComponent(  // Create actor then add component
-      new ```Mesh2DQuad```( // Create Mesh2D Component
+      new Mesh2DQuad( // Create Mesh2D Component
       "Mesh2DQuad", // Name
       new Transform( // Transform
         new Vector3f(0f), // Position
