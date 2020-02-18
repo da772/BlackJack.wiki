@@ -5,7 +5,7 @@ This wiki documents the classes and functions of this repository.
 * [Create Application](https://github.com/da772/BlackJack/wiki/ExampleApplication)
 * [Run Application](https://github.com/da772/BlackJack/wiki/ExampleEntryPoint)
 * [Create Camera](https://github.com/da772/BlackJack/wiki/ExampleCamera)
-* Create Scene
+* [Create Scene](https://github.com/da772/BlackJack/wiki/ExampleScene)
 * Manage Events
 * Create Actor
 * Create Component
