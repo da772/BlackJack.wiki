@@ -24,4 +24,4 @@ public class Main {
 
 
 ```
-[Previous](https://github.com/da772/BlackJack/wiki/ExampleEntryPoint) | [Next](https://github.com/da772/BlackJack/wiki/ExampleCamera)
+[Previous](https://github.com/da772/BlackJack/wiki/ExampleApplication) | [Next](https://github.com/da772/BlackJack/wiki/ExampleCamera)
