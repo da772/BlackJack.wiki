@@ -7,7 +7,6 @@ package application;
 
 import engine.CameraController;
 import engine.Events.Event;
-import renderer.Renderer;
 import engine.Scene;
 
 public class TestScene extends Scene {
