@@ -41,8 +41,9 @@ public class TestScene extends Scene {
 	}
 }
 ```
+# Adding a scene
 ### TestApplication.java
-```
+```Java
  CameraController camera
         @Override
 	protected void OnInit() {
@@ -53,4 +54,4 @@ public class TestScene extends Scene {
                new TestScene("TestScene", camera);        // Create Scene with a unique identifier of TestScene
                SceneManager.SetCurrentScene("TestScene);  // Set TestScene as the currently active scene
 	}
-``
+```
