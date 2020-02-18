@@ -1,6 +1,7 @@
 # Creating an Application class
 Creating an application is as simple as creating a class that extends the Application class. The constructor must call super to ensure the window is created correctly.
 
+### TestingApp.java
 ``` Java
 import engine.Application;
 import engine.Events.Event;
