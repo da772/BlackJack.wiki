@@ -52,6 +52,6 @@ public class TestScene extends Scene {
                                                                       // takes in an aspect ratio
 
                new TestScene("TestScene", camera);        // Create Scene with a unique identifier of TestScene
-               SceneManager.SetCurrentScene("TestScene);  // Set TestScene as the currently active scene
+               SceneManager.SetCurrentScene("TestScene");  // Set TestScene as the currently active scene
 	}
 ```
