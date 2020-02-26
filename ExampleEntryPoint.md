@@ -22,4 +22,6 @@ public class Main {
 
 
 ```
-[Previous](https://github.com/da772/BlackJack/wiki/ExampleApplication) | [Next](https://github.com/da772/BlackJack/wiki/ExampleCamera)
+<p align="center">
+<a href="https://github.com/da772/BlackJack/wiki/ExampleApplication" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleCamera" > Next</a>
+</p>
