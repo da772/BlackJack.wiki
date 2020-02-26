@@ -50,7 +50,7 @@ public class TestingApp extends Application {
 	
 	
 }
-
+```
 # Handling events
 Applications by default have the window events routed to their OnEvent function. The parameter passed, Event, can be casted to many different event types which gives full control of all the events received. 
 
