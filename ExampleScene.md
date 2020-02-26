@@ -54,4 +54,6 @@ public class TestScene extends Scene {
                SceneManager.SetCurrentScene("TestScene");  // Set TestScene as the currently active scene
 	}
 ```
-[Previous](https://github.com/da772/BlackJack/wiki/ExampleCamera) | [Next](https://github.com/da772/BlackJack/wiki/ExampleEvents)
+<p align="center">
+<a href="https://github.com/da772/BlackJack/wiki/ExampleCamera" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleEvents" > Next</a>
+</p>
