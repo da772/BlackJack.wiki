@@ -52,4 +52,6 @@ public class TestingApp extends Application {
 }
 
 ```
-[Next](https://github.com/da772/BlackJack/wiki/ExampleEntryPoint)
+<p align="center">
+<a href="https://github.com/da772/BlackJack/wiki/ExampleEntryPoint" > Next</a>
+</p>
