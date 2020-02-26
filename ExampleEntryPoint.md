@@ -1,8 +1,6 @@
 # Entry Point
-To run an application edit the Main.java class inside of the Engine package to create an application of your custom class. 
+To run an application first create it in the main function, then call Init(), which initializes the values, Run() which is the main application loop, and Shutdown() which cleans up the process.
 ```Java
-package engine;
-
 import application.TestingApp;
 
 /**
