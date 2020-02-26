@@ -15,4 +15,6 @@ Applications by default have the window events routed to their OnEvent function.
                 }
 	};
 ```
-[Previous](https://github.com/da772/BlackJack/wiki/ExampleScene) | [Next](https://github.com/da772/BlackJack/wiki/ExampleActor)
+<p align="center">
+<a href="https://github.com/da772/BlackJack/wiki/ExampleScene" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleActor" > Next</a>
+</p>
