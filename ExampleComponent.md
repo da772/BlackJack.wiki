@@ -33,5 +33,5 @@ public void OnBegin() {
 ```
 
 <p align="center">
-<a href="https://github.com/da772/BlackJack/wiki/ExampleScene" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleComponent" > Next</a>
+<a href="https://github.com/da772/BlackJack/wiki/ExampleActor" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleGUI" > Next</a>
 </p>
