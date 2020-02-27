@@ -7,7 +7,8 @@ This wiki documents the classes and functions of this repository.
 * [Create Camera](https://github.com/da772/BlackJack/wiki/ExampleCamera)
 * [Create Scene](https://github.com/da772/BlackJack/wiki/ExampleScene)
 * [Create Actor](https://github.com/da772/BlackJack/wiki/ExampleActor)
-* [Create Component](https://github.com/da772/BlackJack/wiki/Component)
+* [Create Component](https://github.com/da772/BlackJack/wiki/ExampleComponent)
+* [Creating GUI](https://github.com/da772/BlackJack/wiki/ExampleGUI)
 
 
 
