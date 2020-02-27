@@ -55,5 +55,5 @@ public class TestScene extends Scene {
 	}
 ```
 <p align="center">
-<a href="https://github.com/da772/BlackJack/wiki/ExampleCamera" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleEvents" > Next</a>
+<a href="https://github.com/da772/BlackJack/wiki/ExampleCamera" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleActor" > Next</a>
 </p>
