@@ -7,77 +7,8 @@ This wiki documents the classes and functions of this repository.
 * [Create Camera](https://github.com/da772/BlackJack/wiki/ExampleCamera)
 * [Create Scene](https://github.com/da772/BlackJack/wiki/ExampleScene)
 * [Create Actor](https://github.com/da772/BlackJack/wiki/ExampleActor)
-* Create Component
+* [Create Component](https://github.com/da772/BlackJack/wiki/Component)
 
 
 
-***
-
-### Classes
-**Engine:**
-* [Actor](https://github.com/da772/BlackJack/wiki/Actor)
-* [Application](https://github.com/da772/BlackJack/wiki/Application)
-* [Camera]
-* [CameraController]
-* [Collider2D]
-* [Collision2D]
-* [Component]
-* [Debugger]
-* [Events]
-* [Input]
-* [KeyCodes]
-* [Main]
-* [Scene]
-* [SceneManager]
-* [TextureAtlas]
-* [Window]
-
-***
-
-**Renderer:**
-* Buffer
-* GUIRenderer
-* Renderer
-* Renderer2D
-* Shader
-* ShaderLib
-* Texture
-* TextureCoords
-* Transform
-* VertexArray
-
-***
-
-**Renderer.GUI**
-* GUI
-* GUIQuad
-* GUIText
-* GUITextQuad_Draggable
-* GUITextQuad
-
-***
-
-**Renderer.Mesh**
-* Mesh2D
-* Mesh2DBackground
-* Mesh2DQuad
-
-**Renderer.Text**
-* Character
-* FontType
-* Line
-* MetaFile
-* TextMeshCreator
-* TextMeshData
-* Word
-
-***
-
-**Util**
-* FileLoader
-* MathLib
-* Timing
-
-
-***
 
