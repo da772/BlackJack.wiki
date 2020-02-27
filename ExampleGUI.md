@@ -91,5 +91,5 @@ public void OnBegin() {
 }
 ```
 <p align="center">
-<a href="https://github.com/da772/BlackJack/wiki/ExampleActor" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleGUI" > Next</a>
+<a href="https://github.com/da772/BlackJack/wiki/ExampleComponent" >Previous</a> |<a href="https://github.com/da772/BlackJack/wiki/ExampleMesh2D" > Next</a>
 </p>
