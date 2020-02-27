@@ -47,6 +47,57 @@ public void OnBegin() {
    myActor.AddComponent(guiText);
 }
 ```
+
+# GUI Interaction
+To add interaction to GUI elements you must override the OnMouseEnter function and OnMouseExit function. If the mouse enters or exits the dimensions of the GUI these functions will be called automatically. Most GUI elements have Collision enabled by default, however GUI elements like Text have their collision disabled by default. To disable or enable a GUI elements collision use the SetGUICollision() function and pass either true or false. If an element requires window event information like mouse position, mouse buttons, or key presses they can be marked as selected. Only one GUI can be selected at once, GUI elements are selected by calling the SelectGUI function, and deselected calling the DeselctGUI function. Once selected,  all of the window events are passed to the GUI's SelectedOnEvent function. This function allows for the creation of buttons, draggable GUIs, and much much more.
+### TestScene.java
+```Java
+@Override
+public void OnBegin() {
+   Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string
+   // Create a blank white quad that is 25% of the screen size in the middle of the screen
+   // this GUI will also print a message when left clicked
+   GUIQuad texturedGUI = new GUIQuad(
+           "myGUI", // Identifying string
+           new Transform( // Transform (position, rotation, scale)
+               new Vector3f(0f,0f,0f), // Position -1 to 1, -1 being far left of screen 1 being far right and 0 being 
+                                       //  center, the Z position indicates the order it should be drawn, higher on top
+               new Vector3f(0f,0f,0f), // Rotation
+               new Vector3f(.25f,.25f,1f) // Scale, based on percentage of screen, ex 1 = entire screen, .5 = half of 
+          ),                              // screen
+          "Images/blankTexture.png", // Texture image, blankTexture.png is an empty square
+          new Vector4f(1f,1f,1f,1f)  // Color of the quad (red, green, blue, alpha)
+          )
+          {
+	     @Override
+	     protected void OnMouseEnter() {
+	       // Mouse Entered. Set it as selected GUI
+               SelectGUI();
+	     }
+	     @Override
+	     protected void OnMouseExit() {
+	       // Mouse Exited. Set it as not selected
+               DeselectGUI();
+	     }
+             @Override
+             public void SelectedOnEvent(Event e) {
+               //When selected capture events 
+               // Determine if mouse has been pressed
+               if (e instanceof Events.MouseButtonPressedEvent) { 
+                  // Cast event into mouse pressed event
+                  Events.MouseButtonPressedEvent mousePressed = (Events.MouseButtonPressedEvent)e;
+                  // Get which button was pressed
+                  if (mousePressed.GetKeyCode() == KeyCodes.MOUSE_LEFT) {
+                    // Print information
+                    System.out.println("GUI clicked!");
+                  }
+                  
+               }
+             }
+          };
+   myActor.AddComponent(texturedGUI);
+}
+```
 # GUI Parenting
 When adding a child to a GUI the position of the child will change. It will no longer be position based on the screen, but instead be positioned based on the position of its parent. For example, if the parent GUI is 25% to the right and 25% up and the child GUI is 0% to the left and 0% up, it will not be in the center of the screen. It will instead be at the center of the parent's position so child's position will actually be 25% to the right and 25% up.
 ### TestScene.java
