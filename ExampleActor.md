@@ -1,11 +1,11 @@
 # Creating an Actor
-To run an application first create it in the main function, then call Init(), which initializes the values, Run() which is the main application loop, and Shutdown() which cleans up the process.
+Actors are created and handled by the current scene. Creating an actor is done by calling new Actor() inside the context of an active scene. Actors are destroyed by calling Actor.Remove().
 
 ### TestScene.java
 ```Java
 @Override
 public void OnBegin() {
-    Actor myActor = new Actor("myActor", this) // Creates new actor called my actor on this scene
+    Actor myActor = new Actor("myActor") // Creates new actor called my actor on this scene
     {
         @Override
         public void OnBegin() {
