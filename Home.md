@@ -1,4 +1,4 @@
-## Welcome to the BlackJack wiki!
+## Welcome to the BlackJack Engine wiki!
 This wiki documents the classes and functions of this repository.
 
 ### Getting Started
