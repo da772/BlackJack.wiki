@@ -1,5 +1,5 @@
 # Create Camera
-Before selecting a camera, you must select which type of camera you want to create, either Orthographic or Perspective. To create a camera you should create a camera controller which will create a camera for you.
+Before selecting a camera, you must select which type of camera you want to create, either Orthographic or Perspective. To create a camera you must create a camera controller which will create a camera for you.
 
 ### TestApplication.java ( or any other custom application class)
 ```Java
