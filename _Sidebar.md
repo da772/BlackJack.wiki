@@ -1,6 +1,6 @@
-<h2 align=center><a href="https://github.com/da772/BlackJack/wiki/Home"> Home </a> </h2>
+
 <div>
-  <h2 align=center> Getting Started </h3>
+  <h2 align=center><a href="https://github.com/da772/BlackJack/wiki/Home"> Getting Started </a> </h2>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleApplication"> Create Application</a></p>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleEntryPoint"> Run Application </a></p>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleCamera"> Create Camera </a></p>
