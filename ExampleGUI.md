@@ -59,14 +59,14 @@ public void OnBegin() {
 @Override
 public void OnBegin() {
    Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string  
-   // Creates red text that takes up 25% of the width of the screen.
+   // Creates button that takes up 25% of the screen
    GUIButton guiButton = new GUIButton(
         "myGUI", // Identifying string
         new Transform( // Transform (position, rotation, scale)
         new Vector3f(0f,0f,1f),// Position -1 to 1, -1 being far left of screen 1 being far right 
                                // and 0 being center, the Z position indicates the order it should be drawn, higher on top
         new Vector3f(0f,0f,0f), // Rotation
-        new Vector3f(1f,1f,1f) // Scale, based on percentage of screen, ex 1 = entire screen, .5 = half of screen
+        new Vector3f(.25f,.25f,1f) // Scale, based on percentage of screen, ex 1 = entire screen, .5 = half of screen
 	),
         "Images/Buttons/mainMenuButtonUp.png", // Normal button image 
         "Images/Buttons/mainMenuButtonDown.png", // Pressed button image
@@ -105,7 +105,7 @@ public void OnBegin() {
 @Override
 public void OnBegin() {
    Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string  
-   // Creates red text that takes up 25% of the width of the screen.
+   // Creates slider background
    GUISlider guiSlider = new GUISlider(
         "myGUI", // Identifying string
         new Transform( // Transform (position, rotation, scale)
@@ -124,6 +124,7 @@ public void OnBegin() {
                // Called when slider moves
              }
            };
+   // Creates the slider's draggable bar
    GUISliderBar sliderBar = new GUISliderBar( "mySliderBar", // Identifying string
         new Transform( // Transform (position, rotation, scale)
         new Vector3f(0f,0f,1f),// Position -1 to 1, -1 being far left of screen 1 being far right 
