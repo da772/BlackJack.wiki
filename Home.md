@@ -11,8 +11,8 @@ This wiki documents the classes and functions of this repository.
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleScene"> Creating a Scene </a></p>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleActor"> Creating a Actor</a></p>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleComponent"> Creating a Component</a></p>
-  <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleGUI"> Creating a GUI</a></p>
-  <p align=center> <a href="https://github.com/da772/BlackJack/wiki/Mesh2D"> Creating a Mesh2D</a></p>
+  <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleGUI"> Creating the GUI</a></p>
+  <p align=center> <a href="https://github.com/da772/BlackJack/wiki/Mesh2D"> Creating a 2D Mesh</a></p>
 </div>
 
 
