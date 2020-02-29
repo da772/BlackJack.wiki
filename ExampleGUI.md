@@ -1,5 +1,10 @@
 # Creating GUI
 GUIs, or Graphical User Interfaces, are created to allow for visual user input into an application. GUIs are components which are added to actors to display on the screen. GUIs can also have children which allows for bundling multiple GUI components into one single component.
+### Elements
+* [Textured Quad](#Creating-a-simple-Textured-GUI)
+* [Text](#creating-a-text-gui-element)
+* [Button](#creating-a-button-gui-element)
+* [Slider](#creating-a-slider-gui-element)
 
 # Creating a simple Textured GUI
 ### TestScene.java
@@ -45,6 +50,94 @@ public void OnBegin() {
          true); // Center text?
 
    myActor.AddComponent(guiText);
+}
+```
+
+# Creating a Button Gui Element
+### TestScene.java
+```Java
+@Override
+public void OnBegin() {
+   Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string  
+   // Creates red text that takes up 25% of the width of the screen.
+   GUIButton guiButton = new GUIButton(
+        "myGUI", // Identifying string
+        new Transform( // Transform (position, rotation, scale)
+        new Vector3f(0f,0f,1f),// Position -1 to 1, -1 being far left of screen 1 being far right 
+                               // and 0 being center, the Z position indicates the order it should be drawn, higher on top
+        new Vector3f(0f,0f,0f), // Rotation
+        new Vector3f(1f,1f,1f) // Scale, based on percentage of screen, ex 1 = entire screen, .5 = half of screen
+	),
+        "Images/Buttons/mainMenuButtonUp.png", // Normal button image 
+        "Images/Buttons/mainMenuButtonDown.png", // Pressed button image
+        new Vector4f(1f,0f,0f,1f)  // Color of the quad (red, green, blue, alpha)
+         ) {
+             @Override
+             protected void OnSelect() {
+               // When the mouse is over the button
+             }
+
+             @Override
+             protected void OnDeselect() {
+               // When the mouse leaves the button
+             }
+
+             @Override
+             protected void OnMousePressed() {
+               // When the mouse is down on the button
+             }
+
+             @Override
+             protected void OnMouseReleased() {
+               // When the mouse is released on the buttton
+             }
+
+
+           };
+
+   myActor.AddComponent(guiButton);
+}
+```
+
+# Creating a Slider Gui Element
+### TestScene.java
+```Java
+@Override
+public void OnBegin() {
+   Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string  
+   // Creates red text that takes up 25% of the width of the screen.
+   GUISlider guiSlider = new GUISlider(
+        "myGUI", // Identifying string
+        new Transform( // Transform (position, rotation, scale)
+        new Vector3f(0f,0f,1f),// Position -1 to 1, -1 being far left of screen 1 being far right 
+                               // and 0 being center, the Z position indicates the order it should be drawn, higher on top
+        new Vector3f(0f,0f,0f), // Rotation
+        new Vector3f(.20f,.02f,1f) // Scale, based on percentage of screen, ex 1 = entire screen, .5 = half of screen
+	),
+        "Images/blankTexture.png", // Texture of slider
+        new Vector4f(1f,0f,0f,1f),  // Color of the quad (red, green, blue, alpha)
+        0f, // Min value
+        50f // Max Value
+         ) {
+             @Override
+             protected void OnValueChanged(float value) {
+               // Called when slider moves
+             }
+           };
+   GUISliderBar sliderBar = new GUISliderBar( "mySliderBar", // Identifying string
+        new Transform( // Transform (position, rotation, scale)
+        new Vector3f(0f,0f,1f),// Position -1 to 1, -1 being far left of screen 1 being far right 
+                               // and 0 being center, the Z position indicates the order it should be drawn, higher on top
+        new Vector3f(0f,0f,0f), // Rotation
+        new Vector3f(.035f,.0175f,1f) // Scale, based on percentage of screen, ex 1 = entire screen, .5 = half of screen
+	),
+        "Images/blankTexture.png", // Texture of slider
+        new Vector4f(1f,0f,0f,1f),  // Color of the quad (red, green, blue, alpha)
+        .5f, // Position of bar, 0 - 1
+        false // vertical slide?
+        );
+   guiSlider.AddChild(sliderBar);
+   myActor.AddComponent(guiSlider);
 }
 ```
 
