@@ -9,5 +9,6 @@
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleComponent"> Creating a Component</a></p>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/ExampleGUI"> Creating a GUI</a></p>
   <p align=center> <a href="https://github.com/da772/BlackJack/wiki/Mesh2D"> Creating a Mesh2D</a></p>
+  <p align=center> <a href="https://github.com/da772/BlackJack/wiki/Audio"> Creating Audio</a></p>
 </div>
 
