@@ -11,7 +11,7 @@
 @Override
 public void OnBegin() {
    Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string
-   // Create a blank white quad that is 25% of the screen size in the middle of the screen
+   
   Mesh2DQuad myQuad = new Mesh2DQuad(
              "testMesh", // Unique Identifier
              new Transform(), // Transform
@@ -29,7 +29,7 @@ public void OnBegin() {
 @Override
 public void OnBegin() {
    Actor myActor = new Actor("myActor"); // Creates new actor called my actor on this scene, takes in identifier string
-   // Create a blank white quad that is 25% of the screen size in the middle of the screen
+  
   Mesh2DInstancedQuad myInstancedQuad = new Mesh2DInstancedQuad("mesh2DInstanced", // Unique identifier
 		new Transform(), // Transform
 		ShaderLib.Shader_2DQuadInstanced, // Shader
