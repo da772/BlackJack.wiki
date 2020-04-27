@@ -4,7 +4,7 @@ All audio is controlled by the audio manager which creates audio sources that it
 ### Elements
 * [Creating an Audio Source](#Creating-an-Audio-Source)
 * [Playing and Stopping an Audio Source](#Playing-and-stopping-an-audio-source)
-* [Adjusting category volume](#adjusting-category-volume)
+* [Adjusting category volume](#adjusting-sound-category-volume)
 
 
 # Creating an Audio Source
